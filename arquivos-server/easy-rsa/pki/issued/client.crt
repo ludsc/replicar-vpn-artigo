@@ -1,0 +1,84 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            7d:a4:91:38:43:7f:03:ce:75:ba:af:22:19:11:d2:80
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN=Easy-RSA CA
+        Validity
+            Not Before: Dec 12 00:21:39 2026 GMT
+            Not After : Mar 16 00:21:39 2029 GMT
+        Subject: CN=client
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:e2:80:a7:bc:0e:e7:07:d9:6c:a7:88:74:19:8d:
+                    6a:cc:8c:4d:ff:ec:df:d5:90:aa:c1:82:e3:ff:6b:
+                    78:52:2d:1c:95:24:a1:8e:cf:d1:4c:db:17:79:5a:
+                    9b:90:01:68:0f:6f:90:f7:eb:47:32:2a:5a:ad:b8:
+                    c0:a6:60:55:6a:90:9e:dd:80:42:f0:2d:ad:67:fe:
+                    7c:9e:0d:87:12:dd:d2:3e:23:22:4e:1c:ab:d9:7c:
+                    4c:79:04:2c:11:61:b3:04:71:89:a0:73:4c:ca:de:
+                    eb:fe:49:9b:d2:f9:69:b4:c9:7d:de:b6:ff:68:12:
+                    ca:c3:c0:12:23:b2:ed:a0:7b:58:2c:2f:3f:5e:06:
+                    6d:9e:d3:ea:a4:6d:fb:d8:c2:cb:08:ea:d0:af:b5:
+                    96:ab:3a:d0:32:40:33:e7:f6:45:b3:ae:f0:a7:75:
+                    6c:90:10:da:5e:77:01:e9:c4:a2:e0:81:e4:b9:1c:
+                    d2:04:74:26:a3:ce:f6:a3:0e:f8:f6:7f:22:c7:b3:
+                    0f:33:e0:5b:cf:e4:fe:1b:d7:bb:9d:4c:d0:5b:00:
+                    9a:24:03:bd:26:e1:a3:6d:81:c1:bd:7b:d5:23:e3:
+                    4c:f8:00:c5:7c:32:bc:86:8b:bc:be:21:11:91:fa:
+                    74:2a:2c:0d:31:ae:39:42:ec:2c:13:35:8c:32:e8:
+                    a2:69
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                21:C4:9C:7F:34:0C:96:24:49:8A:EE:6F:EC:8D:66:F8:78:19:6F:F1
+            X509v3 Authority Key Identifier: 
+                keyid:C7:A7:42:B8:BA:55:C1:A3:D6:1A:C3:78:18:0D:21:A5:F4:D4:87:92
+                DirName:/CN=Easy-RSA CA
+                serial:15:32:5A:C9:9D:33:78:64:5E:ED:0A:E8:05:F5:E8:61:60:A0:17:C5
+            X509v3 Extended Key Usage: 
+                TLS Web Client Authentication
+            X509v3 Key Usage: 
+                Digital Signature
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        1b:f2:32:7e:09:b2:41:80:d2:54:de:bd:fa:05:94:4f:6d:56:
+        53:45:80:e8:30:2f:23:cd:25:34:ad:c1:ad:b4:fd:d4:95:bf:
+        ec:ba:eb:a2:6a:07:65:70:76:07:69:c3:15:34:41:1b:8c:58:
+        50:ab:0c:0c:cb:f4:ae:9a:db:b0:4d:e1:73:ca:a3:48:f7:18:
+        c2:8a:bb:00:09:8b:bb:02:0f:a1:27:c1:75:57:1d:43:a9:f3:
+        0d:6e:ab:58:c6:70:14:03:5f:a7:e4:29:4d:9a:64:f1:36:7b:
+        81:d4:25:b1:90:f7:20:a7:6c:af:48:07:b1:63:86:44:4a:87:
+        a5:34:8b:88:2b:ff:5d:b3:c2:52:81:6c:d1:81:6d:97:6e:86:
+        c2:72:f0:6d:07:f0:f9:83:17:1a:42:3b:a4:93:d9:7c:b0:22:
+        70:04:40:35:c7:17:47:15:fa:43:14:b4:4c:36:92:73:81:75:
+        28:89:65:5b:62:cb:c6:39:a8:a1:33:9e:7b:52:5b:99:36:96:
+        a3:c8:af:33:ad:b9:f8:ca:4c:72:95:63:8f:86:dc:c3:08:4d:
+        4a:45:bb:e1:6c:81:12:9d:f5:12:69:c2:db:32:ce:ac:94:af:
+        f6:aa:18:56:8a:14:43:0e:4c:b4:a3:63:84:a8:60:cb:61:27:
+        96:d6:df:11
+-----BEGIN CERTIFICATE-----
+MIIDVDCCAjygAwIBAgIQfaSROEN/A851uq8iGRHSgDANBgkqhkiG9w0BAQsFADAW
+MRQwEgYDVQQDDAtFYXN5LVJTQSBDQTAeFw0yNjEyMTIwMDIxMzlaFw0yOTAzMTYw
+MDIxMzlaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP
+ADCCAQoCggEBAOKAp7wO5wfZbKeIdBmNasyMTf/s39WQqsGC4/9reFItHJUkoY7P
+0UzbF3lam5ABaA9vkPfrRzIqWq24wKZgVWqQnt2AQvAtrWf+fJ4NhxLd0j4jIk4c
+q9l8THkELBFhswRxiaBzTMre6/5Jm9L5abTJfd62/2gSysPAEiOy7aB7WCwvP14G
+bZ7T6qRt+9jCywjq0K+1lqs60DJAM+f2RbOu8Kd1bJAQ2l53AenEouCB5Lkc0gR0
+JqPO9qMO+PZ/IsezDzPgW8/k/hvXu51M0FsAmiQDvSbho22Bwb171SPjTPgAxXwy
+vIaLvL4hEZH6dCosDTGuOULsLBM1jDLoomkCAwEAAaOBojCBnzAJBgNVHRMEAjAA
+MB0GA1UdDgQWBBQhxJx/NAyWJEmK7m/sjWb4eBlv8TBRBgNVHSMESjBIgBTHp0K4
+ulXBo9Yaw3gYDSGl9NSHkqEapBgwFjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0GCFBUy
+WsmdM3hkXu0K6AX16GFgoBfFMBMGA1UdJQQMMAoGCCsGAQUFBwMCMAsGA1UdDwQE
+AwIHgDANBgkqhkiG9w0BAQsFAAOCAQEAG/IyfgmyQYDSVN69+gWUT21WU0WA6DAv
+I80lNK3BrbT91JW/7LrromoHZXB2B2nDFTRBG4xYUKsMDMv0rprbsE3hc8qjSPcY
+woq7AAmLuwIPoSfBdVcdQ6nzDW6rWMZwFANfp+QpTZpk8TZ7gdQlsZD3IKdsr0gH
+sWOGREqHpTSLiCv/XbPCUoFs0YFtl26GwnLwbQfw+YMXGkI7pJPZfLAicARANccX
+RxX6QxS0TDaSc4F1KIllW2LLxjmooTOee1JbmTaWo8ivM625+MpMcpVjj4bcwwhN
+SkW74WyBEp31EmnC2zLOrJSv9qoYVooUQw5MtKNjhKhgy2EnltbfEQ==
+-----END CERTIFICATE-----
