@@ -1,0 +1,17 @@
+#cloud-config
+hostname: vpn-server
+manage_etc_hosts: true
+password: "vpnlab"
+chpasswd: { expire: False }
+ssh_pwauth: True
+package_update: true
+packages:
+  - iperf3
+  - wireguard-tools
+  - openvpn
+  - easy-rsa
+  - strongswan
+  - strongswan-pki
+  - libcharon-extra-plugins
+  - sysstat
+  - jq
