@@ -6,7 +6,7 @@ Replicação experimental para avaliação comparativa de desempenho entre **Wir
 
 ## Arquitetura do Laboratório
 
-![Infraestrutura do Laboratório](docs/arquitetura.png)
+![Infraestrutura do Laboratório](imagens/diagrama-arquitetura.jpeg)
 
 > Salve o diagrama gerado em `docs/arquitetura.png` (ou ajuste o caminho acima).
 
