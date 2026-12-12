@@ -8,7 +8,21 @@ Replicação experimental para avaliação comparativa de desempenho entre **Wir
 
 ![Infraestrutura do Laboratório](imagens/diagrama-arquitetura.jpeg)
 
-> Salve o diagrama gerado em `docs/arquitetura.png` (ou ajuste o caminho acima).
+
+## Operação Manual dos Serviços e Geração de Tráfego (`iperf3`)
+
+Antes de gerar tráfego a partir do `vpn-client`, certifique-se de que o servidor `iperf3` esteja ativo no **`vpn-server`** (`iperf3 -s -D` para rodar em segundo plano ou `iperf3 -s` no terminal). Para salvar a saída em JSON (como no benchmark), basta adicionar `-J` ao final dos comandos do cliente.
+
+| Cenário (`CFG`) | Ligar Serviço | Desligar Serviço | Tráfego `iperf3` (no `vpn-client`) |
+|---|---|---|---|
+| **`wireguard`** | **Srv/Cli:** `sudo systemctl start wg-quick@wg0` | **Srv/Cli:** `sudo systemctl stop wg-quick@wg0` | **TCP:** `iperf3 -c 10.0.0.1 -t 30`<br>**UDP:** `iperf3 -c 10.0.0.1 -u -b 1M -t 30` |
+| **`ovpn-udp`** | **Srv:** `sudo systemctl start openvpn-server@server-udp`<br>**Cli:** `sudo systemctl start openvpn-client@client-udp` | **Srv:** `sudo systemctl stop openvpn-server@server-udp`<br>**Cli:** `sudo systemctl stop openvpn-client@client-udp` | **TCP:** `iperf3 -c 10.8.0.1 -t 30`<br>**UDP:** `iperf3 -c 10.8.0.1 -u -b 1M -t 30` |
+| **`ovpn-tcp`** | **Srv:** `sudo systemctl start openvpn-server@server-tcp`<br>**Cli:** `sudo systemctl start openvpn-client@client-tcp` | **Srv:** `sudo systemctl stop openvpn-server@server-tcp`<br>**Cli:** `sudo systemctl stop openvpn-client@client-tcp` | **TCP:** `iperf3 -c 10.8.0.1 -t 30`<br>**UDP:** `iperf3 -c 10.8.0.1 -u -b 1M -t 30` |
+| **`ipsec-psk`** | **Srv/Cli:** `sudo cp /etc/ipsec.conf.psk /etc/ipsec.conf && sudo cp /etc/ipsec.secrets.psk /etc/ipsec.secrets && sudo ipsec restart`<br>**Cli:** `sudo ipsec up vpn` | **Srv/Cli:** `sudo ipsec stop` | **TCP:** `iperf3 -c 10.9.0.1 -t 30`<br>**UDP:** `iperf3 -c 10.9.0.1 -u -b 1M -t 30` |
+| **`ipsec-cert`** | **Srv/Cli:** `sudo cp /etc/ipsec.conf.cert /etc/ipsec.conf && sudo cp /etc/ipsec.secrets.cert /etc/ipsec.secrets && sudo ipsec restart`<br>**Cli:** `sudo ipsec up vpn` | **Srv/Cli:** `sudo ipsec stop` | **TCP:** `iperf3 -c 10.9.0.1 -t 30`<br>**UDP:** `iperf3 -c 10.9.0.1 -u -b 1M -t 30` |
+| **`baseline`** | *(Nenhuma VPN ativa)* | Parar todas as VPNs acima no servidor e no cliente | **TCP:** `iperf3 -c 192.168.56.10 -t 30`<br>**UDP:** `iperf3 -c 192.168.56.10 -u -b 1M -t 30` |
+
+
 
 ### Especificações do Ambiente
 
