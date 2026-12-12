@@ -22,6 +22,18 @@ Antes de gerar tráfego a partir do `vpn-client`, certifique-se de que o servido
 | **`ipsec-cert`** | **Srv/Cli:** `sudo cp /etc/ipsec.conf.cert /etc/ipsec.conf && sudo cp /etc/ipsec.secrets.cert /etc/ipsec.secrets && sudo ipsec restart`<br>**Cli:** `sudo ipsec up vpn` | **Srv/Cli:** `sudo ipsec stop` | **TCP:** `iperf3 -c 10.9.0.1 -t 30`<br>**UDP:** `iperf3 -c 10.9.0.1 -u -b 1M -t 30` |
 | **`baseline`** | *(Nenhuma VPN ativa)* | Parar todas as VPNs acima no servidor e no cliente | **TCP:** `iperf3 -c 192.168.56.10 -t 30`<br>**UDP:** `iperf3 -c 192.168.56.10 -u -b 1M -t 30` |
 
+## Resultado final
+
+| Configuração | Vazão (Mbps) | Latência (ms) | Jitter (ms) | Perda (%) | CPU Cli/Srv (%) |
+|---|---:|---:|---:|---:|---:|
+| `wireguard` | 1681.90 ± 362.21 | 1.56 ± 0.03 | 0.12 ± 0.04 | 0.00% | 21.5% / 17.7% |
+| `ipsec-psk` | 272.13 ± 11.96 | 0.65 ± 0.09 | 0.05 ± 0.01 | 0.00% | 17.4% / 10.3% |
+| `ipsec-cert` | 285.30 ± 66.31 | 0.76 ± 0.06 | 0.31 ± 0.43 | 0.00% | 18.0% / 8.1% |
+| `ovpn-udp` | 216.41 ± 13.68 | 1.62 ± 0.10 | 0.13 ± 0.07 | 0.00% | 16.9% / 10.5% |
+| `ovpn-tcp` | 187.88 ± 52.00 | 1.62 ± 0.11 | 10.30 ± 0.20 | 0.00% | 18.4% / 12.0% |
+| `baseline` | 12849.34 ± 463.74 | 0.82 ± 0.02 | 0.03 ± 0.01 | 0.00% | 16.4% / 9.2% |
+
+
 
 
 ### Especificações do Ambiente
